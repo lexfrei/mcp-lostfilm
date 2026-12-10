@@ -5,7 +5,7 @@ go 1.27.5
 require (
 	github.com/PuerkitoBio/goquery v1.14.0
 	github.com/cockroachdb/errors v1.14.0
-	github.com/modelcontextprotocol/go-sdk v1.9.0
+	github.com/modelcontextprotocol/go-sdk v1.9.1
 	golang.org/x/sync v0.25.0
 )
 
